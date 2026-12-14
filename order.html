@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Учебная форма заявки на компьютерную технику.">
+    <title>Оформление заявки — ByteLab</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-header__logo" href="index.html">
+        <span class="site-header__mark">B</span> ByteLab<span class="site-header__dot">.</span></a>
+        <nav class="site-nav" aria-label="Главное меню">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="index.html">Главная</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="catalog.html">Каталог</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="product.html">Товары</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link site-nav__link--active" aria-current="page" href="order.html">Заявка</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="contacts.html">Контакты</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="delivery.html">Доставка</a></li>
+          </ul>
+        </nav>
+        <a class="button button--small" href="order.html">Оставить заявку</a>
+      </div>
+    </header>
+    <main id="main">
+      <div class="container page-content">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span aria-hidden="true"> / </span>
+          <span aria-current="page">Заявка</span>
+        </nav>
+        <div class="page-heading">
+          <p class="eyebrow">ОБРАТНАЯ СВЯЗЬ</p>
+          <h1>Оформление заявки</h1>
+          <p>Заполните форму — поля со звёздочкой обязательны.</p>
+        </div>
+        <div class="order-layout">
+          <section class="order-panel" aria-labelledby="order-title">
+            <h2 id="order-title">Ваши данные</h2>
+            <dialog class="order-demo" open aria-labelledby="order-title">
+              <form class="order-form" method="dialog">
+                <div class="order-form__field">
+                  <label for="customer-name">Имя *</label>
+                  <input id="customer-name" name="name" type="text" autocomplete="given-name" placeholder="Иван" required>
+                </div>
+                <div class="order-form__field">
+                  <label for="customer-email">E-mail *</label>
+                  <input id="customer-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+                </div>
+                <div class="order-form__field">
+                  <label for="customer-phone">Телефон *</label>
+                  <input id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+                </div>
+                <div class="order-form__field">
+                  <label for="product-choice">Выбранный товар *</label>
+                  <select id="product-choice" name="product" required>
+                    <option value="">Выберите товар</option>
+                    <option value="keyboard">Клавиатура Pulse K75</option>
+                    <option value="mouse">Мышь Vector M2</option>
+                    <option value="headset">Гарнитура Echo H7</option>
+                    <option value="monitor">Монитор Frame 27</option>
+                    <option value="laptop">Ноутбук Core 15</option>
+                    <option value="stand">Подставка Lift S1</option>
+                    <option value="other">Другой вопрос</option>
+                  </select>
+                </div>
+                <div class="order-form__field">
+                  <label for="customer-comment">Комментарий</label>
+                  <textarea id="customer-comment" name="comment" rows="4" placeholder="Уточните ваш вопрос"></textarea>
+                </div>
+                <div class="order-form__field order-form__field--check">
+                  <input type="checkbox" id="consent" name="consent" value="yes" required>
+                  <label for="consent">Согласен на обработку данных в учебном сценарии *</label>
+                </div>
+                <p class="muted">Используйте вымышленные данные. Форма демонстрационная, без отправки на сервер.</p>
+                <div class="order-form__actions">
+                  <button class="button" type="submit">Отправить заявку</button>
+                  <button type="reset" class="button button--outline">Очистить</button>
+                </div>
+              </form>
+            </dialog>
+            <div class="form-note" id="form-result" role="status">
+              <strong>Проверка формы завершена.</strong>
+              <p>Учебная заявка заполнена корректно. Данные не отправлены.</p>
+              <a class="button button--outline" href="order.html">Заполнить снова</a>
+            </div>
+          </section>
+          <aside class="order-summary">
+            <h2>Что дальше?</h2>
+            <ol>
+              <li>Выберите товар из списка.</li>
+              <li>Заполните обязательные поля.</li>
+              <li>Проверьте встроенную HTML-валидацию.</li>
+            </ol>
+            <p>В учебной версии заказ не создаётся.</p>
+            <a href="catalog.html">← Вернуться в каталог</a>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div>
+          <strong>ByteLab.</strong>
+          <p>Учебный каталог компьютерной техники.</p>
+        </div>
+        <div>
+          <a href="index.html#advantages">Преимущества</a>
+          <a href="index.html#faq">Вопросы и ответы</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <small>© 2026 ByteLab · Учебный проект</small>
+      </div>
+    </footer>
+    <a class="back-top" href="#top" aria-label="Наверх">↑</a>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

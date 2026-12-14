@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Компьютерная техника и аксессуары: категории и цены.">
+    <title>Каталог — ByteLab</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-header__logo" href="index.html">
+        <span class="site-header__mark">B</span> ByteLab<span class="site-header__dot">.</span></a>
+        <nav class="site-nav" aria-label="Главное меню">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="index.html">Главная</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link site-nav__link--active" aria-current="page" href="catalog.html">Каталог</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="product.html">Товары</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="order.html">Заявка</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="contacts.html">Контакты</a></li>
+            <li class="site-nav__item">
+            <a class="site-nav__link"  href="delivery.html">Доставка</a></li>
+          </ul>
+        </nav>
+        <a class="button button--small" href="order.html">Оставить заявку</a>
+      </div>
+    </header>
+    <main id="main">
+      <div class="container page-content">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span aria-hidden="true"> / </span>
+          <span aria-current="page">Каталог</span>
+        </nav>
+        <div class="page-heading">
+          <p class="eyebrow">КАТАЛОГ</p>
+          <h1>Найди свою технику</h1>
+          <p>Шесть товаров для работы, учёбы и развлечений.</p>
+        </div>
+        <div class="catalog-layout">
+          <aside class="catalog-filter" aria-label="Категории и фильтры">
+            <h2>Категории</h2>
+            <ul class="category-list">
+              <li>
+              <a href="#cat-keyboard">Клавиатуры</a></li>
+              <li>
+              <a href="#cat-mouse">Мыши</a></li>
+              <li>
+              <a href="#cat-headset">Звук</a></li>
+              <li>
+              <a href="#cat-monitor">Мониторы</a></li>
+              <li>
+              <a href="#cat-laptop">Ноутбуки</a></li>
+              <li>
+              <a href="#cat-stand">Аксессуары</a></li>
+            </ul>
+            <form class="filter-form">
+              <fieldset disabled>
+                <legend>Цена, ₽</legend>
+                <label for="price-min">От</label>
+                <input id="price-min" name="min" type="number" placeholder="2000">
+                <label for="price-max">До</label>
+                <input id="price-max" name="max" type="number" placeholder="65000">
+                <label class="check-label">
+                <input name="available" type="checkbox"> В наличии</label>
+                <button class="button" type="button" disabled>Применить</button>
+              </fieldset>
+              <p class="muted">Фильтры — статический макет для КР №1. Категории работают как ссылки.</p>
+            </form>
+          </aside>
+          <section aria-labelledby="catalog-title">
+            <h2 id="catalog-title">Все товары <span class="muted">/ 6</span></h2>
+            <div class="product-grid product-grid--catalog">
+              <div class="catalog-item" id="cat-keyboard">
+                <article class="product-card product-card--featured">
+                  <a class="product-card__image-link" href="product.html#keyboard">
+                  <img class="product-card__image" src="images/keyboard.svg" alt="Клавиатура Pulse K75" width="360" height="290"></a>
+                  <span class="product-card__badge">Хит</span>
+                  <div class="product-card__body">
+                    <span class="product-card__category">Клавиатуры</span>
+                    <h3 class="product-card__title">Клавиатура Pulse K75</h3>
+                    <p class="product-card__description">Механическая клавиатура с компактной раскладкой.</p>
+                    <div class="product-card__bottom">
+                      <strong class="product-card__price">6 490 ₽</strong>
+                      <a class="button button--outline button--small" href="product.html#keyboard">Подробнее<span class="visually-hidden">: Клавиатура Pulse K75</span></a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="catalog-item" id="cat-mouse">
+                <article class="product-card">
+                  <a class="product-card__image-link" href="product.html#mouse">
+                  <img class="product-card__image" src="images/mouse.svg" alt="Мышь Vector M2" width="360" height="290"></a>
+                  <span class="product-card__badge">Новинка</span>
+                  <div class="product-card__body">
+                    <span class="product-card__category">Мыши</span>
+                    <h3 class="product-card__title">Мышь Vector M2</h3>
+                    <p class="product-card__description">Лёгкая игровая мышь с точным сенсором.</p>
+                    <div class="product-card__bottom">
+                      <strong class="product-card__price">3 290 ₽</strong>
+                      <a class="button button--outline button--small" href="product.html#mouse">Подробнее<span class="visually-hidden">: Мышь Vector M2</span></a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="catalog-item" id="cat-headset">
+                <article class="product-card">
+                  <a class="product-card__image-link" href="product.html#headset">
+                  <img class="product-card__image" src="images/headset.svg" alt="Гарнитура Echo H7" width="360" height="290"></a>
+                  <div class="product-card__body">
+                    <span class="product-card__category">Звук</span>
+                    <h3 class="product-card__title">Гарнитура Echo H7</h3>
+                    <p class="product-card__description">Закрытые наушники с микрофоном.</p>
+                    <div class="product-card__bottom">
+                      <strong class="product-card__price">5 990 ₽</strong>
+                      <a class="button button--outline button--small" href="product.html#headset">Подробнее<span class="visually-hidden">: Гарнитура Echo H7</span></a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="catalog-item" id="cat-monitor">
+                <article class="product-card product-card--featured">
+                  <a class="product-card__image-link" href="product.html#monitor">
+                  <img class="product-card__image" src="images/monitor.svg" alt="Монитор Frame 27" width="360" height="290"></a>
+                  <span class="product-card__badge">Хит</span>
+                  <div class="product-card__body">
+                    <span class="product-card__category">Мониторы</span>
+                    <h3 class="product-card__title">Монитор Frame 27</h3>
+                    <p class="product-card__description">27-дюймовый монитор для работы и игр.</p>
+                    <div class="product-card__bottom">
+                      <strong class="product-card__price">18 990 ₽</strong>
+                      <a class="button button--outline button--small" href="product.html#monitor">Подробнее<span class="visually-hidden">: Монитор Frame 27</span></a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="catalog-item" id="cat-laptop">
+                <article class="product-card">
+                  <a class="product-card__image-link" href="product.html#laptop">
+                  <img class="product-card__image" src="images/laptop.svg" alt="Ноутбук Core 15" width="360" height="290"></a>
+                  <div class="product-card__body">
+                    <span class="product-card__category">Ноутбуки</span>
+                    <h3 class="product-card__title">Ноутбук Core 15</h3>
+                    <p class="product-card__description">Универсальный ноутбук для учёбы и работы.</p>
+                    <div class="product-card__bottom">
+                      <strong class="product-card__price">64 990 ₽</strong>
+                      <a class="button button--outline button--small" href="product.html#laptop">Подробнее<span class="visually-hidden">: Ноутбук Core 15</span></a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="catalog-item" id="cat-stand">
+                <article class="product-card">
+                  <a class="product-card__image-link" href="product.html#stand">
+                  <img class="product-card__image" src="images/stand.svg" alt="Подставка Lift S1" width="360" height="290"></a>
+                  <span class="product-card__badge">Скидка</span>
+                  <div class="product-card__body">
+                    <span class="product-card__category">Аксессуары</span>
+                    <h3 class="product-card__title">Подставка Lift S1</h3>
+                    <p class="product-card__description">Алюминиевая подставка для ноутбука.</p>
+                    <div class="product-card__bottom">
+                      <strong class="product-card__price">2 490 ₽</strong>
+                      <a class="button button--outline button--small" href="product.html#stand">Подробнее<span class="visually-hidden">: Подставка Lift S1</span></a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div>
+          <strong>ByteLab.</strong>
+          <p>Учебный каталог компьютерной техники.</p>
+        </div>
+        <div>
+          <a href="index.html#advantages">Преимущества</a>
+          <a href="index.html#faq">Вопросы и ответы</a>
+          <a href="contacts.html">Контакты</a>
+        </div>
+        <small>© 2026 ByteLab · Учебный проект</small>
+      </div>
+    </footer>
+    <a class="back-top" href="#top" aria-label="Наверх">↑</a>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
